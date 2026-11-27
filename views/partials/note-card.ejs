@@ -1,0 +1,7 @@
+<article class="note-card">
+  <div class="note-card-top"><span class="subject-pill"><%= note.subject %></span><span class="semester-label">Sem <%= note.semester %></span></div>
+  <a class="note-card-title" href="/notes/<%= note._id %>"><%= note.title %></a>
+  <p class="note-description"><%= note.description || 'A student-shared resource for your next study session.' %></p>
+  <div class="note-meta"><span><span class="mini-avatar"><%= note.userId && note.userId.name ? note.userId.name.slice(0, 1).toUpperCase() : 'S' %></span><%= note.userId && note.userId.name ? note.userId.name : 'StudySphere student' %></span><span><i class="bi bi-download"></i> <%= note.downloads || 0 %></span></div>
+  <div class="note-card-foot"><span><i class="bi bi-file-earmark-pdf"></i> PDF notes</span><a href="/notes/<%= note._id %>">View notes <i class="bi bi-arrow-up-right"></i></a></div>
+</article>
