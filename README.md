@@ -2,6 +2,8 @@
 
 StudySphere is a student-powered library for sharing, finding, and discussing course notes. Students can create an account, publish PDF notes, search by title or subject, filter by semester, preview or download a resource, and discuss it with classmates.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fvs982790-oss%2FStudySphere)
+
 ## Problem statement
 
 Useful class notes are often scattered across group chats, drives, and personal devices. Students can have trouble finding relevant, trustworthy material when they need it. StudySphere gives a college community one searchable space for peer-shared learning resources.
@@ -92,7 +94,7 @@ Then open [http://localhost:3000](http://localhost:3000). Use `npm start` for a 
 
 ## Deploy to Render
 
-The included `render.yaml` defines a free Node web service and a `/healthz` health check. To deploy it, connect this GitHub repository to Render and create a Blueprint from the repository. During setup, provide `MONGODB_URI` for a MongoDB Atlas database; Render generates `SESSION_SECRET` and keeps it outside the repository. Configure Atlas network access for the deployed service as required by your cluster.
+The included `render.yaml` defines a free Node web service and a `/healthz` health check. Click **Deploy to Render** above to create the Blueprint from this public repository. During setup, provide `MONGODB_URI` for a MongoDB Atlas database; Render generates `SESSION_SECRET` and keeps it outside the repository. Configure Atlas network access for the deployed service as required by your cluster. This public-repository setup uses manual deploys; trigger a new deploy in Render after pushing code changes.
 
 Render's free web service can spin down after inactivity, so its first request after a pause may be slow. Its local filesystem is ephemeral: uploaded PDFs in `public/uploads` can disappear when the service restarts or redeploys. Use persistent file storage before relying on uploads for lasting data.
 
