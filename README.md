@@ -129,17 +129,6 @@ Add screenshots of the landing page, dashboard, and notes library here after run
 
 - Add hackathon team member names here.
 
-## GitHub upload
+## GitHub repository
 
-Create an empty repository on GitHub, then run these commands from this directory (replace the remote with your own repository URL):
-
-```bash
-git init
-git add .
-git commit -m "Build StudySphere notes sharing platform"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Do not commit `.env`, `node_modules`, or uploaded PDFs.
+This project is published at [vs982790-oss/StudySphere](https://github.com/vs982790-oss/StudySphere). The `.gitignore` file excludes `.env`, `node_modules`, and uploaded PDFs.
