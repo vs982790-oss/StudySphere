@@ -3,7 +3,7 @@ services:
     name: studysphere
     runtime: node
     plan: free
-        autoDeployTrigger: off
+    autoDeployTrigger: off
     buildCommand: npm ci
     startCommand: npm start
     healthCheckPath: /healthz
